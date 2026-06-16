@@ -1,0 +1,16 @@
+Parameter,Value,Unit
+Gain,2.00,V/V
+Bandwidth,1.00e+10,Hz
+Power,1.50e-03,W
+Load Capacitance,5.00e-14,F
+Supply Voltage,1.00,V
+NMOS Length,6e-08,m
+NMOS Width,1.25e-05,m
+NMOS VGS,0.48,V
+NMOS gm/ID,8.38,1/V
+NMOS gm/gds,3.00,
+PMOS Length,1.8e-07,m
+PMOS Width,2.38e-05,m
+PMOS VSG,0.73,V
+PMOS gm/ID,4.19,1/V
+PMOS gm/gds,6.00,
